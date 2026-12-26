@@ -1,23 +1,16 @@
 # StayOps Module Ownership
 
-## Developer 1 — Platform & Foundation
-Frontend: `platform-admin`, `subscriptions`, `tenant-property`
-Backend: `PlatformAdmin`, `Subscriptions`, `Tenants`, `Properties`
-Primary shared backend maintainer: `backend/app/Core`, `Config`, `Database`, `Middleware`, `Shared`
+| Developer | Assigned modules |
+|---|---|
+| Afsal Ahamed | Platform Administration; Subscription & Plan Management; Tenant & Property Management; Shared Platform Services |
+| Pradeep Khan | Booking & Inventory; Hotel Website & CMS; Guest Management & Guest Portal; Front Desk & Stay Management |
+| Yogeshwaran | Housekeeping & Maintenance; Folios, Services & Payments; Staff & Workforce; Notifications; Reports & Analytics; Integrations |
 
-## Developer 2 — Booking & Guest Experience
-Frontend: `booking-inventory`, `website-cms`, `guest-portal`, `front-desk`
-Backend: `Booking`, `Inventory`, `Website`, `Guests`, `FrontDesk`
-Primary shared frontend maintainer: `frontend/src/app`, `frontend/src/shared`
+Each owner is responsible for the module's frontend, backend, CSS, JavaScript, module routes, module configuration, tests, documentation and migrations where applicable.
 
-## Developer 3 — Hotel Operations & Business
-Frontend: `housekeeping-maintenance`, `folios-payments`, `staff-workforce`, `notifications`, `reporting`, `integrations`
-Backend: `Housekeeping`, `Maintenance`, `Folios`, `Payments`, `Staff`, `Notifications`, `Reporting`, `Integrations`
-Coordinates shared integration tests and operational test coverage.
+Shared infrastructure is not owned exclusively by a module. The primary maintainers are:
+- Backend shared infrastructure: Afsal (coordinate before changing).
+- Frontend shared infrastructure: Pradeep (coordinate before changing).
+- Cross-module integration tests: all owners; Afsal coordinates integration.
 
-## Shared-file rules
-- Module owners work in their assigned module folders.
-- Shared files are changed through coordination and pull requests.
-- Database migrations are module-organized but centrally reviewed and ordered.
-- No developer independently changes an existing shared table or migration.
-- Every developer uses a separate feature branch and submits pull requests to `develop`.
+Ownership does not prevent review or collaboration. It defines who coordinates and approves changes to that area.

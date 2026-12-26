@@ -1,14 +1,17 @@
-# PRIFENT StayOps
+# StayOps – Team Development Starter
 
-Starter repository structure for the StayOps modular hotel-management SaaS.
+StayOps is a modular-monolith, multi-tenant hotel operations platform.
 
-## Team workflow
-- `main`: stable/release-ready code.
-- `develop`: shared integration branch.
-- `feature/<module-name>`: individual module work.
-- Keep module implementation inside its assigned frontend/backend module folders.
-- Coordinate changes to shared folders, API contracts, and database migrations.
-- Never commit secrets, production credentials, private guest data, or database backups.
+## Approved baseline
+- Frontend: HTML, CSS and Vanilla JavaScript
+- Backend: PHP 8.3+
+- Database: MariaDB 11.4 / MySQL-compatible, InnoDB, utf8mb4
+- Web server: Apache
+- API: REST/JSON under `/api/v1`
+- API documentation: OpenAPI 3.x
+- Architecture: modular monolith; shared multi-tenant database
 
 ## Important
-This archive provides the agreed starter folder structure only. It does not contain application implementation or a validated production database schema.
+This repository structure is a development baseline, not a completed application. Do not add credentials, `.env` files, production data, or real guest information. The existing SQL schema is a planning baseline and must be reviewed and migrated deliberately before production use.
+
+See `MODULE_OWNERSHIP.md` and `TEAM_DEVELOPMENT_GUIDELINES.md` before coding.
